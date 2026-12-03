@@ -1,0 +1,19 @@
+__pycache__/
+images/
+xenv/
+.env
+
+# Added for public release
+.env.*
+!.env.example
+token.json
+credentials.json
+sessions/
+tokens/
+node_modules/
+.venv/
+venv/
+*.pyc
+.next/
+.vercel/
+.DS_Store
